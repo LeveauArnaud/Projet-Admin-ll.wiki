@@ -82,6 +82,10 @@ www         IN      A       135.125.101.189
 # Troubleshooting
 Il est possible de vérifier les logs du serveur depuis : 
 * l'extérieur du conteneur, via la commande 
-``` docker log <nom du conteneur> ```
+``` 
+docker log <nom du conteneur> 
+```
 * l'intérieur du conteneur, dans le dossier bind
-``` /var/log/bind/```
+``` 
+/var/log/bind/
+```
