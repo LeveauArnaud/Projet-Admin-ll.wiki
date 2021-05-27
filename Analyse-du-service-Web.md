@@ -1,9 +1,9 @@
 # Besoins techniques
 L'entreprise WoodyToys a besoin de 2 sites web publiques : 
 * Un site vitrine
-> disponible via l'adresse : [www.m1-3.ephec-ti.be](www.m1-3.ephec-ti.be)
+> disponible via l'adresse : [www.m1-3.ephec-ti.be](//www.m1-3.ephec-ti.be)
 * Un site revendeur b2b
-> disponible via l'adresse : [b2b.m1-3.ephec-ti.be](b2b.m1-3.ephec-ti.be)
+> disponible via l'adresse : [b2b.m1-3.ephec-ti.be](//b2b.m1-3.ephec-ti.be)
 
 # Identification et comparaison des solutions possibles
 ## Identification
