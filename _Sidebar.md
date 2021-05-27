@@ -23,4 +23,4 @@
 * [Analyse & schéma](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Analyse-service-analuse-schema)
 * [Configuration](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Configuration)
 * [Documentation](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Documentation)
-* [Sécurisation](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/S%C3%A9curisation
+* [Sécurisation](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/S%C3%A9curisation)
