@@ -19,7 +19,6 @@
 * [Documentation du service web](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Documentation-du-service-VOIP)
 * [Sécurisation du service Web](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/S%C3%A9curisation-du-service-VOIP)
 # Prototype
-# Service Web
 * [Analyse & schéma](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Analyse-service-analuse-schema)
 * [Configuration](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Configuration)
 * [Documentation](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Documentation)
