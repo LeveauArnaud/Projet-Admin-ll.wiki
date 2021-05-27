@@ -31,5 +31,5 @@ Malgré ces points positif, il possède un point négatif : obligation de le red
 # Eléments de configuration
  - [X] : DockerFile
  - [X] : Fichier de zone ( SOA EXTERNE )
- - [] : Fichier de zone ( SOA INTERNE )
- - [] : Resolveur
+ - [ ] : Fichier de zone ( SOA INTERNE )
+ - [ ] : Resolveur
