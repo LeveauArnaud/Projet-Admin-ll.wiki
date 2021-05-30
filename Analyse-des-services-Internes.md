@@ -1,8 +1,9 @@
 # Besoins techniques
 1.  Un serveur SOA INTERNE en zone INTRANET
-2.  Un serveur Resolveur en zone INTRANET
+2.  Un serveur Résolveur en zone INTRANET
 3.  Un serveur Web pour l'ERP
-3.  Un serveur Base de Données
+4.  Un serveur Base de Données
+5.  Gestions des postes Employers
 
 # Identification et comparaison des solutions possibles
 ## Identification
@@ -37,3 +38,4 @@ Fork open source communautaire de MySQL, conçu comme un remplacement de MySQL a
  - [ ] : Resolveur
  - [ ] : DB
  - [ ] : WEB ERP
+ - [ ] : Gestions des postes Employers
