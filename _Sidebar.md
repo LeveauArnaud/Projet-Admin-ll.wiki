@@ -1,23 +1,28 @@
-# Service DNS
-* [Analyse du service DNS](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Analyse-du-service-DNS)
-* [Etat des configurations du service DNS](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Etat-des-configurations-du-service-DNS)
-* [Documentation du service DNS](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Documentation-du-service-DNS)
-* [Sécurisation du service DNS](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/S%C3%A9curisation-du-service-DNS)
-# Service Web
-* [Analyse du service Web](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Analyse-du-service-Web)
-* [Etat des configurations du service Web](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Etat-des-configurations-du-service-web)
-* [Documentation du service web](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Documentation-du-service-Web)
-* [Sécurisation du service Web](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/S%C3%A9curisation-du-service-Web)
+# Service DNS Public
+* [Analyse du service DNS Public](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Analyse-du-service-DNS)
+* [Etat des configurations du service DNS Public](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Etat-des-configurations-du-service-DNS)
+* [Documentation du service DNS Public](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Documentation-du-service-DNS)
+* [Sécurisation du service DNS Public](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/S%C3%A9curisation-du-service-DNS)
+# Service Web Public
+* [Analyse du service Web Public](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Analyse-du-service-Web)
+* [Etat des configurations du service Web Public](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Etat-des-configurations-du-service-web)
+* [Documentation du service web Public](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Documentation-du-service-Web)
+* [Sécurisation du service Web Public](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/S%C3%A9curisation-du-service-Web)
 # Service Mail
-* [Analyse du service Web](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Analyse-du-service-Mail)
-* [Etat des configurations du service Web](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Etat-des-configurations-du-service-Mail)
-* [Documentation du service web](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Documentation-du-service-Mail)
-* [Sécurisation du service Web](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/S%C3%A9curisation-du-service-Mail)
+* [Analyse du service Mail](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Analyse-du-service-Mail)
+* [Etat des configurations du service Mail](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Etat-des-configurations-du-service-Mail)
+* [Documentation du service Mail](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Documentation-du-service-Mail)
+* [Sécurisation du service Mail](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/S%C3%A9curisation-du-service-Mail)
+# Services Internes
+* [Analyse des services Internes](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Analyse-des-services-Internes)
+* [Etat des configurations des services Internes](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Etat-des-configurations-des-services-Internes)
+* [Documentation des services Internes](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Documentation-des-services-Internes)
+* [Sécurisation des services Internes](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/S%C3%A9curisation-des-services-Internes)
 # Service VOIP
-* [Analyse du service Web](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Analyse-du-service-VOIP)
-* [Etat des configurations du service Web](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Etat-des-configurations-du-service-VOIP)
-* [Documentation du service web](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Documentation-du-service-VOIP)
-* [Sécurisation du service Web](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/S%C3%A9curisation-du-service-VOIP)
+* [Analyse du service VOIP](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Analyse-du-service-VOIP)
+* [Etat des configurations du service VOIP](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Etat-des-configurations-du-service-VOIP)
+* [Documentation du service VOIP](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Documentation-du-service-VOIP)
+* [Sécurisation du service VOIP](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/S%C3%A9curisation-du-service-VOIP)
 # Prototype
 * [Analyse & schéma](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Analyse-service-analuse-schema)
 * [Configuration](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Configuration)
