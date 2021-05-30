@@ -1,7 +1,5 @@
 # Besoins techniques
 1.  Un serveur SOA EXTERNE en zone DMZ
-2.  Un serveur SOA INTERNE en zone INTRANET
-3.  Un serveur Resolveur en zone INTRANET
 
 # Identification et comparaison des solutions possibles
 ### Identification
@@ -31,5 +29,3 @@ Malgré ces points positif, il possède un point négatif : obligation de le red
 # Eléments de configuration
  - [X] : DockerFile
  - [X] : Fichier de zone ( SOA EXTERNE )
- - [ ] : Fichier de zone ( SOA INTERNE )
- - [ ] : Resolveur
