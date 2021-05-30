@@ -14,9 +14,9 @@ Il est le serveur de courriel par défaut dans plusieurs systèmes de type UNIX,
 Serveur IMAP et POP3 pour les systèmes d'exploitation Unix et dérivés, conçu avec comme premier but la sécurité.
 
 # Eléments de configuration
-- [ ] : Installation et configuration PostFix
-- [ ] : Installation et configuration Dovecot
-- [ ] : Définir un MX
+- [ ] : Installation et configuration PostFix (DockerFile )
+- [ ] : Installation et configuration Dovecot (DockerFile )
+- [ ] : Définir un MX ( SOA )
 - [ ] : Attribuer les adresses emails et leurs informations d'accès 
 - [ ] : Mettre en place SpamAssassin
 - [ ] : Tester le service
