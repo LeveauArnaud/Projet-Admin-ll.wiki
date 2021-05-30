@@ -18,20 +18,20 @@ Un autre point d’amélioration aurait été de automatiser le déploiement sur
 - [X] Testé
 - [X] Documentation
 - [X] Sécurisation
-* ### Service Réseau Interne
+* ### Services Réseau Interne
 Étant seul pour le projet, service pas configuré
-- [ ] Analyse
+- [X] Analyse
 - [ ] Configuré
 - [ ] Testé
 - [ ] Documentation
-- [ ] Sécurisation
+- [X] Sécurisation
 * ### Service Mail
 Étant seul pour le projet, service pas configuré
-- [ ] Analyse
+- [X] Analyse
 - [ ] Configuré
 - [ ] Testé
 - [ ] Documentation
-- [ ] Sécurisation
+- [X] Sécurisation
 * ### Service VOIP
 Étant seul pour le projet, service pas configuré
 - [ ] Analyse
