@@ -21,3 +21,5 @@ To                         Action      From
 443                        ALLOW       Anywhere                  
 53                         ALLOW       Anywhere   
 ```
+# Autres 
+### Sécurisation propre à chaque service, définie dans la section sécurisation du service
