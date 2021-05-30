@@ -27,5 +27,6 @@ En plus d'est très flexible et stable, il peut être utilisé à la fois comme 
 Malgré ces points positif, il possède un point négatif : obligation de le redémarrer après une modification.
 
 # Eléments de configuration
- - [X] : DockerFile
- - [X] : Fichier de zone ( SOA EXTERNE )
+- [X] : Installer et configurer BIND9 ( DockerFile )
+- [X] : Fichier de zone ( SOA EXTERNE )
+- [X] : Tester le service
