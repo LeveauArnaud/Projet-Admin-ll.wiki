@@ -4,8 +4,4 @@
 - [ ] : Le service mail est accessible
 - [ ] : Le service de VoIP est accessible
 
-### Zone Intranet
-- [ ] : Le site intranet (erp) est accessible
-- [ ] : Résolveur DNS est installé et configuré
-- [ ] : Une zone reverse est configurée
 
