@@ -33,9 +33,10 @@ Système de gestion de base de données relationnelle et objet (SGBDRO), disponi
 * MariaDB
 Fork open source communautaire de MySQL, conçu comme un remplacement de MySQL avec plus de fonctionnalités, de nouveaux moteurs de stockage de bonnes performances et open source.
 ## Eléments de configuration
- - [ ] : DockerFile
+ - [ ] : Installer et Configurer Apache ( DockerFile )
  - [ ] : Fichier de zone ( SOA INTERNE )
  - [ ] : Resolveur
  - [ ] : DB
  - [ ] : WEB ERP
  - [ ] : Gestions des postes Employers
+ - [ ] : Tester les services
