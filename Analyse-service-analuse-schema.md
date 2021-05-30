@@ -3,3 +3,12 @@
 # Schéma du prototype
 Étant seul dans mon groupe pour la réalisation du projet seulement une partie du prototype à été réalisé.
 ![https://github.com/LeveauArnaud/Projet-Admin-ll/blob/main/images%20wiki/Projet%20Admin%20II%20-%20physique.png](https://github.com/LeveauArnaud/Projet-Admin-ll/blob/main/images%20wiki/Projet%20Admin%20II%20-%20physique.png)
+
+# Plan D'adressage
+
+| Physique                            | Zone                | IP                                   |
+|-------------------------------------|---------------------|--------------------------------------|
+| - Direction<br>- Secrétariat        | Direction           | 192.168.0.0 /24                      |
+| - Comptabilité<br>- Commerciaux     | Administratif       | 192.168.1.0 /24                      |
+| - Hangar<br>- Atelier de production | Atelier             | 192.168.2.0 /24                      |
+| - Serveurs                          | - DMZ<br>- INTRANET | - 172.16.1.0 /24<br>- 172.16.0.0 /24 |
