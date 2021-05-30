@@ -1,5 +1,9 @@
 # Démarrer un service sur un VPS
 * Mettre à jour le VPS
+```
+apt-get update
+apt-get upgrade
+```
 * Installer et configurer Fail2Ban 
 * Installer et configurer UFW
 * Copier les fichiers de configurations sur le VPS
