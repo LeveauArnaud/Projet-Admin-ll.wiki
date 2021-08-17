@@ -1,10 +1,12 @@
 # Modélisation du réseau
+
 ![https://github.com/LeveauArnaud/Projet-Admin-ll/blob/main/images%20wiki/Projet%20Admin%20II%20-%20logique.png](https://github.com/LeveauArnaud/Projet-Admin-ll/blob/main/images%20wiki/Projet%20Admin%20II%20-%20logique.png)
 # Schéma du prototype
 Étant seul dans mon groupe pour la réalisation du projet seulement une partie du prototype à été réalisé.
 C'est à dire les services suivants : 
 * DNS PUBLIC
-* WEB PUBLIQUE
+* WEB PUBLIC
+Le détail de l'implémentation de ces services se trouve sur le schéma ci dessous.
 ![https://github.com/LeveauArnaud/Projet-Admin-ll/blob/main/images%20wiki/Projet%20Admin%20II%20-%20physique.png](https://github.com/LeveauArnaud/Projet-Admin-ll/blob/main/images%20wiki/Projet%20Admin%20II%20-%20physique.png)
 
 # Plan D'adressage
