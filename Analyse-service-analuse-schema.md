@@ -16,6 +16,7 @@ Le détail du réseau de l'entreprise se trouve sur le schéma ci dessous.
 C'est à dire les services suivants : 
 * DNS PUBLIC
 * WEB PUBLIC
+
 Le détail de l'implémentation de ces services se trouve sur le schéma ci dessous.
 ![https://github.com/LeveauArnaud/Projet-Admin-ll/blob/main/images%20wiki/Projet%20Admin%20II%20-%20physique.png](https://github.com/LeveauArnaud/Projet-Admin-ll/blob/main/images%20wiki/Projet%20Admin%20II%20-%20physique.png)
 
