@@ -1,4 +1,13 @@
 # Modélisation du réseau
+Le réseau de l'entreprise WoodyToys est divisé en 5 Zones protégées par un Pare-feu, dans chacunes des zones on retrouve des éléments physiques/Lieux de l'entreprise ( [Plan D'adressage](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Analyse-service-analuse-schema#plan-dadressage).
+Voici la liste des différentes zones :  
+* DMZ
+* INTRANET
+* ATELIER
+* ADMINISTRATIF
+* DIRECTION
+
+Le détail du réseau de l'entreprise se trouve sur le schéma ci dessous.
 
 ![https://github.com/LeveauArnaud/Projet-Admin-ll/blob/main/images%20wiki/Projet%20Admin%20II%20-%20logique.png](https://github.com/LeveauArnaud/Projet-Admin-ll/blob/main/images%20wiki/Projet%20Admin%20II%20-%20logique.png)
 # Schéma du prototype
