@@ -52,8 +52,13 @@ Pour ajouter une nouvelle page web il faut  :
 Pour renouveler le certificat il faut  : 
 1. se rentre dans le container via la commande 
 - `docker exec -it <id du container> bash`
-2. Dans le dossier /usr/bin/
-- `.certbot`
+2. Dans le dossier /usr/bin/ lancer certbot
+- `./certbot`
+3. Accepter tout ce qu'ils disent, si les configurations DNS sont correctes, nos sites web sont détectés et les fichiers de configurations vont être modifiés. Nos sites web sont maintenant sécurisés.
+4. Nous pouvons vérifier les configuration sur le site www.ssllabs.com : 
+* [b2b](https://www.ssllabs.com/ssltest/analyze.html?d=b2b.m1-3.ephec-ti.be)
+* [www](https://www.ssllabs.com/ssltest/analyze.html?d=www.m1-3.ephec-ti.be)
+
 # Troubleshooting
 En cas de dysfonctionnement d'un des site web, on peut consulter les logs dans le dossier suivant '/var/log/apache2' de notre container. On y trouve les fichiers suivants:
 * access.log: Il se compose d'une multitude de lignes où chaque ligne correspondant à une requête.
