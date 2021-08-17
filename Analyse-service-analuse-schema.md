@@ -1,5 +1,6 @@
 # Modélisation du réseau
-Le réseau de l'entreprise WoodyToys est divisé en 5 Zones protégées par un Pare-feu, dans chacunes des zones on retrouve des éléments physiques/Lieux de l'entreprise ( [Plan D'adressage](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Analyse-service-analuse-schema#plan-dadressage).
+Le réseau de l'entreprise WoodyToys est divisé en 5 Zones protégées par un Pare-feu, dans chacunes des zones on retrouve des éléments physiques/Lieux de l'entreprise ( [Plan D'adressage](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Analyse-service-analuse-schema#plan-dadressage)).
+
 Voici la liste des différentes zones :  
 * DMZ
 * INTRANET
