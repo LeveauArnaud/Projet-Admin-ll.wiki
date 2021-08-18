@@ -4,7 +4,7 @@
 * [Documentation du service DNS Public](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Documentation-du-service-DNS)
 * [Sécurisation du service DNS Public](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/S%C3%A9curisation-du-service-DNS)
 # Service Web Public
-* [Analyse du service Web Public](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Analyse-du-service-Web)
+* [Analyse du service Web Public](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Analyse-du-service-Web-Public)
 * [Etat des configurations du service Web Public](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Etat-des-configurations-du-service-web)
 * [Documentation du service web Public](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Documentation-du-service-Web)
 * [Sécurisation du service Web Public](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/S%C3%A9curisation-du-service-Web)
