@@ -119,7 +119,7 @@ Quelques Ressources Records (RR) utiles:
 
 
 # Troubleshooting
-*LOG 
+## LOG 
 
 Il est possible de vérifier les logs du serveur depuis : 
 * l'extérieur du conteneur, via la commande 
@@ -130,7 +130,7 @@ docker log <nom du conteneur>
 ``` 
 /var/log/bind/
 ```
-*DIG
+## DIG
 
 Il est possible de vérifier l'état du DNS en interrogeant directement le serveur.
 Nous allons donc utiliser la commande `dig` 
@@ -148,5 +148,5 @@ dig -t SOA < Nom du Domaine >
 dig -t MX < Nom du Domaine >
 ``` 
 
-* MXtoolbox
+## MXtoolbox
 [mxtoolbox.com](mxtoolbox.com) permet de tester les MX Records d'un domaine
