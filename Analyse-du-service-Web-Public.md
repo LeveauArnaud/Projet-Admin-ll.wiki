@@ -32,3 +32,4 @@ Il a été décidé d'utiliser Apache comme serveur Web.<br>
 * Prends en charge de nombreux packages pour répondre aux besoins
 * Très bonne stabilité.
 
+# Éléments de configuration
