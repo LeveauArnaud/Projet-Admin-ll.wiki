@@ -33,3 +33,11 @@ Il a été décidé d'utiliser Apache comme serveur Web.<br>
 * Très bonne stabilité.
 
 # Éléments de configuration
+- [X] : Installer et configurer Apache ( DockerFile )
+- [X] : Configurer les virtual Host pour les différents sites
+- [X] : Mise en place de https
+- [X] : Créer les pages web pour le site vitrine et b2b
+- [X] : Installer et configurer Mysql ( DockerFile )
+- [X] : Créer la DataBase ( DockerFile )
+- [X] : Configurer un backend en PHP pour la communication site web/db
+- [X] : Tester le service
