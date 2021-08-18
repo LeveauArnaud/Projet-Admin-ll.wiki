@@ -3,10 +3,15 @@ Le réseau de l'entreprise WoodyToys est divisé en 5 Zones protégées par un P
 
 Voici la liste des différentes zones :  
 * DMZ
+  * Contient tous les services accessibles via l'extérieur ( SOA_ext, WEB_ext, MAIL, VOIP )
 * INTRANET
+  * Contient tous les services accessibles via l'intérieur ( SOA_int, WEB_intt, DB, RESOLVEUR )
 * ATELIER
+  * Comprend l'hangar et l'atelier de production
 * ADMINISTRATIF
+  * Comprend la comptabilité et les commerciaux
 * DIRECTION
+  * Comprend la direction et le secrétariat
 
 Le détail du réseau de l'entreprise se trouve sur le schéma ci dessous.
 
