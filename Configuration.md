@@ -4,7 +4,7 @@ Etant seul pour le projet tous les Fichiers de configurations se trouvent direct
 Un autre point d’amélioration aurait été de automatiser le déploiement sur les vps.  
 
 # Workflow de développement
-[https://github.com/LeveauArnaud/Projet-Admin-ll/blob/main/images%20wiki/workFlow.png](https://github.com/LeveauArnaud/Projet-Admin-ll/blob/main/images%20wiki/workFlow.png)
+![](https://github.com/LeveauArnaud/Projet-Admin-ll/blob/main/images%20wiki/workFlow.png)
 # Etat d'avancement et de fonctionnement du prototype
 * ### Service DNS externe
 - [X] Analyse
