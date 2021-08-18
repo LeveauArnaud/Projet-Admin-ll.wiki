@@ -79,7 +79,48 @@ ns          IN      A       135.125.101.189
 b2b         IN      A       135.125.101.189
 www         IN      A       135.125.101.189
 ```
+# Maintenance
+## Modification du SOA_EXT
+* rentrer dans le container
+``` 
+docker exec -it soa-ext bash
+```
+* Une fois dans le container, les fichiers de configurations du serveur DNS se trouvent dans le dossier `/etc/bind`
+``` 
+cd /etc/bind
+```
+* Pour Modifier/Ajouter/Supprimer une Zone, il suffit d'ouvrir le fichier named.conf
+``` 
+nano named.conf
+```
+* Pour Modifier/Ajouter/Supprimer un RR d'une zone, il suffit d'ouvrir le fichier de cette zone
+``` 
+nano <nom de la zone>
+```
+_exemple pour modifier les RR de la zone m1-3.ephec-ti.be_
+![](https://github.com/LeveauArnaud/Projet-Admin-ll/blob/main/images%20wiki/Screenshot%202021-08-18%20at%2010.42.20.png)
+
+* Procédure lors de Modification/Ajoute/Suppression d'un RR dans une zone
+
+Le service est rajouté dans le fichier de zone de la manière suivante :
+```
+< nom du service > IN < RR > < adresse IP > 
+```
+Voici une liste des RR fréquemments utilisés : 
+Quelques Ressources Records (RR) utiles:
+
+* A => définit une adresse IPv4
+* AAAA => définit une adresse IPv6
+* SOA => Définit le serveur d'autorité du domaine
+* CNAME => Permet de réaliser un alias (un raccourci) d'un hôte vers un autre.
+* MX => Définit le serveur mail du domaine
+* SRV => Permet de localiser un service
+* NS => Permet déléguer la gestion d'une zone à un serveur de nom faisant autorité
+
+
 # Troubleshooting
+*LOG 
+
 Il est possible de vérifier les logs du serveur depuis : 
 * l'extérieur du conteneur, via la commande 
 ``` 
@@ -89,3 +130,23 @@ docker log <nom du conteneur>
 ``` 
 /var/log/bind/
 ```
+*DIG
+
+Il est possible de vérifier l'état du DNS en interrogeant directement le serveur.
+Nous allons donc utiliser la commande `dig` 
+_voici quelques commandes de `dig`_
+*Vérifier le `NS` d'un domaine
+```
+dig -t NS < Nom du Domaine >
+``` 
+*Vérifier le `SOA` d'un domaine
+```
+dig -t SOA < Nom du Domaine >
+``` 
+*Vérifier le `MX` d'un domaine
+```
+dig -t MX < Nom du Domaine >
+``` 
+
+* MXtoolbox
+[mxtoolbox.com](mxtoolbox.com) permet de tester les MX Records d'un domaine
