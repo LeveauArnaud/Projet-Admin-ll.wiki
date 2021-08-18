@@ -44,5 +44,5 @@ Un autre point d’amélioration aurait été de automatiser le déploiement sur
 
 Étant occupé tous les jours du quadrimestre jusque mi mai il ne m’était pas possible de travailler sur le projet.
 En plus de cela les autres membres de mon groupe ne m'ont plus données de nouvelles, j'ai donc dû réaliser le projet seul.
-Malgré cela j'ai réussi à mettre en place une documentation et à implémenter 2 services opérationnels. 
+Malgré cela j'ai réussi à mettre en place une documentation et à implémenter 2 services opérationnels DNS-ext ainsi que le web publique. 
 
