@@ -150,3 +150,22 @@ dig -t MX < Nom du Domaine >
 
 ## MXtoolbox
 [mxtoolbox.com](mxtoolbox.com) permet de tester les MX Records d'un domaine
+
+# Erreurs fréquentes
+* Ouvrir le port 53 en UDP/TCP pour le container du service
+> Solution
+* Dans le docker-compose 
+```
+ports:
+      - "53:53/tcp"
+      - "53:53/udp"
+```
+* Dans le dockerfile
+``` 
+expose 53/udp
+expose 53/tcp
+```
+* Déléguer la gestion d'une zone à un serveur de nom faisant autorité
+> Solution
+Rajouter le RR suivant
+< nom_du_domaine > IN NS < ns.nom_du_domaine >
