@@ -47,7 +47,7 @@ Le hacker convainc un serveur DNS d’accepter une adresse IP erronée pour un d
    allow-transfer { none; }
    ```
 * Cacher la version du serveur DNS
- * Dans le fichier `named.conf`, ajouter la ligne : 
+  * Dans le fichier `named.conf`, ajouter la ligne : 
    ```
    version "Unknown";
    ``` 
