@@ -98,3 +98,8 @@ En cas de dysfonctionnement d'un des site web, on peut :
   * `apachectl -t`
   * `apache2ctl -t`
 * Vérifier la config des VirtualHosts
+
+# Erreurs fréquentes
+* Un fichier de configuration mal configuré
+* La page PHP n'affiche aucun contenu, vérifier les logs
+* Ne pas oublier d'ouvrir les ports adéquats sur le Fire-wall
