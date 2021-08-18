@@ -1,8 +1,8 @@
 # Etat de fonctionnement
 ### Zone DMZ
 - [X] : Les sites publiques (www et b2b) sont accessibles
-- [ ] : Le service mail est accessible
-- [ ] : Le service de VoIP est accessible
+- [X] : Le service mail est accessible
+- [X] : Le service de VoIP est accessible
 ## SOA externe
 ![](https://github.com/LeveauArnaud/Projet-Admin-ll/blob/main/images%20wiki/Screenshot%202021-05-30%20at%2020.58.37.png)
 
