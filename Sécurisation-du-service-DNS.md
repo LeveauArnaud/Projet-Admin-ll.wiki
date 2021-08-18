@@ -31,6 +31,16 @@ Le hacker convainc un serveur DNS d’accepter une adresse IP erronée pour un d
 ## Container Docker
 * Mise à jour de Bind9
 * Empêcher la récursion pour éviter les attaques DDoS
+  * Dans le fichier `named.conf`, ajouter la ligne : 
+   ```
+   recursion no;
+   ```
+* Eviter de passer des informations supplémentaires dans les réponses dns
+  * Dans le fichier `named.conf`, ajouter la ligne : 
+   ```
+   additional-from-cache no;
+   additional-from-auth no;
+   ```
 * Empêcher le transfert de Zone
   * Dans le fichier `named.conf`, ajouter la ligne : 
    ```
