@@ -149,7 +149,7 @@ dig -t MX < Nom du Domaine >
 ``` 
 
 ## MXtoolbox
-[mxtoolbox.com](//:www.mxtoolbox.com) permet de tester les MX Records d'un domaine
+[mxtoolbox.com](//www.mxtoolbox.com) permet de tester les MX Records d'un domaine
 
 # Erreurs fréquentes
 * Ouvrir le port 53 en UDP/TCP pour le container du service
