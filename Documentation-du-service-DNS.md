@@ -11,6 +11,9 @@ On y trouve les fichiers suivants :
 #Initialisation à partir de l'image resystit/bind9
 FROM resystit/bind9
 
+# Ajout de packages
+RUN apk update && apk add curl vim wget nano bash openrc --no-cache
+
 #Copie des fichiers de configuration
 COPY named.conf /etc/bind/named.conf
 COPY m1-3.ephec-ti.be /etc/bind/m1-3.ephec-ti.be
@@ -20,44 +23,42 @@ CMD ["named", "-c", "/etc/bind/named.conf", "-g", "-u", "named"]
 ```
 ## named.conf
 ```
-
 options {
-	directory "/var/bind";
+        directory "/var/bind";
 
-	// Configure the IPs to listen on here.
-	listen-on { any; };
-	listen-on-v6 { none; };
+        // Ne pas rendre publique la version de BIND
+        version none;
 
-	// If you want to allow only specific hosts to use the DNS server:
-	allow-query { any; };
+        // Définit utilisation IPV4.
+        listen-on { any; };
+        listen-on-v6 { none; };
 
-	// Specify a list of IPs/masks to allow zone transfers to here.
-	//
-	// You can override this on a per-zone basis by specifying this inside a zone
-	// block.
-	//
-	// Warning: Removing this block will cause BIND to revert to its default
-	//          behaviour of allowing zone transfers to any host (!).
-	allow-transfer {
-		none;
-	};
+        // Ne pas transférer les informations de zones aux DNS secondaires dans notre un cas 1 seul DNS
+        allow-transfer {
+                none;
+        };
 
-	// If you have problems and are behind a firewall:
-	//query-source address * port 53;
+        // Spécifie le fichier dans lequel le démon nommé écrit sa valeur PID 
+        pid-file "/var/run/named/named.pid";
 
-	pid-file "/var/run/named/named.pid";
+        // Emceche la récusrion, permet d'eviter les attaques DDOS
+        allow-recursion { none; };
+        recursion no;
 
-	// Changing this is NOT RECOMMENDED; see the notes above and in
-	// named.conf.recursive.
-	allow-recursion { none; };
-	recursion no;
+        // empêche que d'éventuels données supplémentaires soient envoyés pour éviter le cache-poisoning
+        additional-from-cache no;
+        additional-from-auth no;
 };
-//Définition de la zone
+
+
+// Definition de la zone a utiliser
+// nom de la zone
+// type de zone
+// chemin de la zone
 zone "m1-3.ephec-ti.be" {
     type master;
     file "/etc/bind/m1-3.ephec-ti.be";
 };
-
 ```
 ## m1-3.ephec-ti.be
 Le fichier de zone m1-3.ephec-ti.be traduit tous les services du réseaux en zone DMZ en nom de domaine accessible depuis l'extérieur.
@@ -66,18 +67,33 @@ $ORIGIN m1-3.ephec-ti.be.
 $TTL 604800
 @       IN      SOA     ns.m1-3.ephec-ti.be. a.leveau.students.ephec.be. (
                         1           ; Serial
-                        259200      ; Refresh
+                        604800      ; Refresh
                         86400       ; Retry
                         2419200     ; Expire
                         604800 )    ; Negative Cache TTL
 ;
-; configs du NS
+; name servers - NS record
 @           IN      NS      ns.m1-3.ephec-ti.be.
+@			IN      MX  10  mail
+
+; name servers - A record
 ns          IN      A       135.125.101.189
 
-; nom de domaine pour le Web publique
-b2b         IN      A       135.125.101.189
-www         IN      A       135.125.101.189
+; Services Web
+serverWeb	IN	    A		135.125.101.189
+b2b         IN      CNAME   serverWeb
+www         IN      CNAME   serverWeb
+
+; Services Mail
+mail        IN      A       135.125.101.189
+smtp        IN      CNAME   mail
+pop3        IN      CNAME   mail
+imap        IN      CNAME   mail
+
+; Services VoIP
+_sip._udp	SRV     0       0       5060        sip 
+_sip._tcp 	SRV     0       0       5060        sip
+sip 		IN	    A	    135.125.101.189
 ```
 # Maintenance
 ## Modification du SOA_EXT
