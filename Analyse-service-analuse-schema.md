@@ -23,7 +23,7 @@ C'est à dire les services suivants :
 * WEB PUBLIC
 
 Le détail de l'implémentation de ces services se trouve sur le schéma ci dessous.
-![https://github.com/LeveauArnaud/Projet-Admin-ll/blob/main/images%20wiki/Projet%20Admin%20II%20-%20physique2.png](https://github.com/LeveauArnaud/Projet-Admin-ll/blob/main/images%20wiki/Projet%20Admin%20II%20-%20physique2.png)
+![https://github.com/LeveauArnaud/Projet-Admin-ll/blob/main/images%20wiki/Projet%20Admin%20II%20-%20physique3.png](https://github.com/LeveauArnaud/Projet-Admin-ll/blob/main/images%20wiki/Projet%20Admin%20II%20-%20physique3.png)
 
 # Plan D'adressage
 
