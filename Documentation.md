@@ -109,3 +109,34 @@ sudo ufw delete < port number >
 ```
 sudo ufw status verbose
 ```
+
+# Docker
+Voici une liste de commandes utiles : 
+* `docker ps -a` => Affiche tous les conteneurs
+* `docker ps ` => Affiche tous les conteneurs en cours d'exécution
+* `docker stop nomDuContaineur` => Stopper le conteneur possédant le nom indiqué
+* `docker rm nomDuContaineur ` => Supprime un conteneur /!\ ne fonctionne que si le conteneur est arrêter
+* `docker rmi nomIMG ` => Supprime une image Docker
+* `docker network ls ` => Affiche les réseaux Dockers
+* `docker network rm nomDuReseau ` => Supprime un réseau Docker
+* `docker network inspect nomDuReseau ` => Affiche les information d'un réseau
+* `docker exec -it <nomConteneur> bash ` => Permet de rentrer dans un conteneur avec son nom
+* `docker-compose up ` => Execute le fichier docker-compose.yml
+* `docker network prune ` => Supprime les réseaux non utiliser
+
+## Docker-compose
+le fichier est composé de plusieurs paramètres dont voici les principaux : 
+* `Version` : numéro de la version du fichier
+* `Services` : Paramètre qui regroupe les différents containers
+* `name_service` : nom du container
+* `build` : Spécifie le Chemin du Dockerfile
+* `ports` : Spécifie les ports
+* `networks` : Spécifie le réseau utilisé ainsi que l'adresse IP
+* `volumes` : Spécifie le chemin d'un fichier de configuration
+* `networks` : Permet de créer un réseau
+
+## DockerFile
+le fichier est composé de plusieurs paramètres dont voici les principaux : 
+* `FROM` : Défini l'image que l'on veut utiliser ainsi que sa version
+* `RUN` : lance une commande
+* `COPY` : Permet de copier un fichier vers un dossier cible
