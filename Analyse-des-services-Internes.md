@@ -36,7 +36,7 @@ Fork open source communautaire de MySQL, conçu comme un remplacement de MySQL a
  - [ ] : Installer et Configurer Apache ( DockerFile )
  - [ ] : Fichier de zone ( SOA INTERNE )
  - [ ] : Resolveur
- - [ ] : DB
+ - [X] : DB
  - [ ] : WEB ERP
  - [ ] : Gestions des postes Employers
  - [ ] : Tester les services
