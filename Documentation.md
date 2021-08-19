@@ -38,7 +38,12 @@ ssh < utilisateur >@< ip_du_vps >
 
 * Installer et configurer Fail2Ban 
 * Installer et configurer UFW
-* Récupérer les fichiers 
+### *Soit Récupérer les images sur le dockerHub 
+  * `docker pull he201562/admin2-database`
+  * `docker pull he201562/admin2-soa`
+  * `docker pull he201562/admin2-web-dmz`
+### ou 
+### * Récupérer les fichiers sur le github
 ```
 git clone https://github.com/LeveauArnaud/Projet-Admin-ll.git
 ```
