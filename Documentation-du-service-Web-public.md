@@ -97,9 +97,18 @@ En cas de dysfonctionnement d'un des site web, on peut :
 * Vérifier la syntax des fichiers
   * `apachectl -t`
   * `apache2ctl -t`
-* Vérifier la config des VirtualHosts
+* Vérifier la config des VirtualHosts dans le dossier `/etc/apache2/sites-available/`
 
 # Erreurs fréquentes
 * Un fichier de configuration mal configuré
-* La page PHP n'affiche aucun contenu, vérifier les logs
+* Erreur PHP, par exemple : 
+  * la page PHP n'affiche aucun contenu, il faut alors vérifier les logs
 * Ne pas oublier d'ouvrir les ports adéquats sur le Fire-wall
+   *Vérifier si les ports sont ouverts 
+```
+ ufw status verbose
+```
+   *Ouvrir le port si il est fermé
+```
+  ufw allow < port >
+```
