@@ -28,7 +28,10 @@ ssh-keygen -t rsa -b 4096
 ssh-copy-id -i ~/.ssh/id_rsa.pub < utilisateur >@< ip_du_vps >
 ```
 # Se connecter sur un VPS
-* 'ssh < utilisateur >@< ip_du_vps >'
+* via la commande
+```
+ssh < utilisateur >@< ip_du_vps > 
+```
 * tapez ensuite le mot de passe de l'utilisateur ou le mot de passe de votre clé publique
 
 # Démarrer un service sur un VPS
