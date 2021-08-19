@@ -28,3 +28,5 @@
 * [Configuration](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Configuration)
 * [Documentation](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/Documentation)
 * [Sécurisation](https://github.com/LeveauArnaud/Projet-Admin-ll/wiki/S%C3%A9curisation)
+# Démo
+* Pas possible de les mettres sur le wiki
