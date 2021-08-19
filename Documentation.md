@@ -1,16 +1,55 @@
-# Démarrer un service sur un VPS
+# Prise en main du VPS
+Lors de la première prise en main du VPS il est préférable de suivre ces étapes : 
+* se connecter en root via ssh ( voir section connection VPS )
 * Mettre à jour le VPS
 ```
 apt-get update
 apt-get upgrade
 ```
+* Lister les utilisateurs
+```
+cat /etc/passwd 
+```
+* Créer un nouvel utilisateur
+```
+adduser ‘nom’
+```
+* L'ajouter aux Sudoers
+```
+usermod -aG sudo ‘nom’
+```
+# Créer une clé SSH et l'importer sur le VPS
+* Créer la clé
+```
+ssh-keygen -t rsa -b 4096
+```
+* Importer la clé sur le VPS
+```
+ssh-copy-id -i ~/.ssh/id_rsa.pub < utilisateur >@< ip_du_vps >
+```
+# Se connecter sur un VPS
+* 'ssh < utilisateur >@< ip_du_vps >'
+* tapez ensuite le mot de passe de l'utilisateur ou le mot de passe de votre clé publique
+
+# Démarrer un service sur un VPS
+
 * Installer et configurer Fail2Ban 
 * Installer et configurer UFW
-* Copier les fichiers de configurations sur le VPS
-* Lancer l'installation via la commande `Docker-compose UP` 
+* Récupérer les fichiers 
+```
+git clone https://github.com/LeveauArnaud/Projet-Admin-ll.git
+```
+* Aller dans le dossier 'arnaud'
+```
+cd /Projet-Admin-ll/arnaud
+```
+* Lancer l'installation via la commande 
+```
+Docker-compose UP
+``` 
 
 # Utilisateur Actif & connection par key
-* debian
+* arnaud
 * vvandens
 
 # Fail2Ban
