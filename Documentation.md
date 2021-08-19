@@ -12,11 +12,11 @@ cat /etc/passwd
 ```
 * Créer un nouvel utilisateur
 ```
-adduser ‘nom’
+adduser ‘utilisateur’
 ```
 * L'ajouter aux Sudoers
 ```
-usermod -aG sudo ‘nom’
+usermod -aG sudo ‘utilisateur’
 ```
 # Créer une clé SSH et l'importer sur le VPS
 * Créer la clé
