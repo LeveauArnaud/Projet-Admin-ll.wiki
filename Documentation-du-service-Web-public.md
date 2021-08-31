@@ -52,8 +52,8 @@ RUN service apache2 restart
 [lien vers le fichier : www-le-ssl.conf](https://github.com/LeveauArnaud/Projet-Admin-ll/blob/main/arnaud/Web-dmz/sites-available/www-le-ssl.conf)
 
 # Maintenance
-## Mise à jour d'apache
-`apt-get update`
+## Mise à jour d'apache<br>
+`apt-get update`<br>
 `apt-get upgrade`
 
 ## Ajouter une page web
@@ -82,8 +82,8 @@ Pour ajouter un nouveau site web il faut  :
 3. créer et configurer les fichiers de notre hôte virtuel : 
   * < nouveau site web >.conf
   * < nouveau site web >-le-ssl.conf
-4. Activer les configurations : 
-` a2ensite <nouveau site>.conf `
+4. Activer les configurations : <br>
+` a2ensite <nouveau site>.conf `<br>
 ` service apache2 reload `
 5. Ajouter le RR dans le DNS :
 
@@ -93,13 +93,14 @@ Pour supprimer un site web il faut  :
 1. se rentre dans le container via la commande `docker exec -it <id du container> bash`
 
 2. se rentre le dossier sites-available via `cd /etc/apache2/sites-available/`
-3. Activer les configurations : 
+3. Supprimer les configurations : <br>
 ` a2dissite <site>.conf ` 
 4. supprimer les fichiers de notre hôte virtuel : 
   * < site web >.conf
   * < site web >-le-ssl.conf
+5. Recharger les configurations : <br>
 ` service apache2 reload `
-5. Supprimer le RR dans le DNS : 
+6. Supprimer le RR dans le DNS : 
 
 ## Modifier les configuration d'un site web
 Pour modifier un site web il faut  : 
@@ -110,7 +111,7 @@ Pour modifier un site web il faut  :
 3. modifier les fichiers de notre hôte virtuel : 
   * < site web >.conf
   * < site web >-le-ssl.conf
-4. Activer les configurations : 
+4. Activer les configurations : <br>
 ` a2ensite <nouveau site>.conf `<br>
 ` service apache2 reload `
 5. Ajouter le RR dans le DNS : 
