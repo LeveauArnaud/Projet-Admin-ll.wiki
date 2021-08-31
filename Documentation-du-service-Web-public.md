@@ -59,16 +59,18 @@ RUN service apache2 restart
 ## Ajouter une page web
 Pour ajouter une nouvelle page web il faut  : 
 1. se rentre dans le container via la commande 
-`docker exec -it <id du container> bash`
+`docker exec -it < id du container > bash`
 2. Ajouter la nouvelle page dans le dossier du site web correspondent ( /var/www/b2b ou /var/www  )
+` nano < nouvelle page >`
+3. Sauvegarder la nouvelle page
 
 ## Modifier une page web
 Pour modifier une page web il faut  : 
 1. se rentre dans le container via la commande 
-`docker exec -it <id du container> bash`
+`docker exec -it < id du container > bash`
 2. Accéder au dossier racine du site ( /var/www/<site>  )
 3. Modifier la page : 
-`nano <page>
+`nano < page >`
 4. Sauvegarder la page modifiée 
 
 ## Ajouter un site web
@@ -78,8 +80,8 @@ Pour ajouter un nouveau site web il faut  :
 
 2. se rentre le dossier sites-available via `cd /etc/apache2/sites-available/` 
 3. créer et configurer les fichiers de notre hôte virtuel : 
-  * <nouveau site>.conf
-  * <nouveau site>-le-ssl.conf
+  * < nouveau site web >.conf
+  * < nouveau site web >-le-ssl.conf
 4. Activer les configurations : 
 ` a2ensite <nouveau site>.conf `
 ` service apache2 reload `
@@ -94,8 +96,8 @@ Pour supprimer un site web il faut  :
 3. Activer les configurations : 
 ` a2dissite <site>.conf ` 
 4. supprimer les fichiers de notre hôte virtuel : 
-  * <site>.conf
-  * <site>-le-ssl.conf
+  * < site web >.conf
+  * < site web >-le-ssl.conf
 ` service apache2 reload `
 5. Supprimer le RR dans le DNS : 
 
@@ -106,10 +108,10 @@ Pour modifier un site web il faut  :
 
 2. se rentre le dossier sites-available via `cd /etc/apache2/sites-available/` 
 3. modifier les fichiers de notre hôte virtuel : 
-  * <site>.conf
-  * <site>-le-ssl.conf
+  * < site web >.conf
+  * < site web >-le-ssl.conf
 4. Activer les configurations : 
-` a2ensite <nouveau site>.conf `
+` a2ensite <nouveau site>.conf `<br>
 ` service apache2 reload `
 5. Ajouter le RR dans le DNS : 
 
