@@ -122,7 +122,7 @@ Le service est rajouté dans le fichier de zone de la manière suivante :
 ```
 < nom du service > IN < RR > < adresse IP > 
 ```
-Une fois le fichier de zone modifié, il faut recharger le fichier de zone dans le serveur DNS : 
+Une fois le fichier de zone modifié, il faut recharger le fichier de zone dans le serveur DNS via la commande : 
 ```
 service named reload
 ```
