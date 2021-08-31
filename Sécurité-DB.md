@@ -55,7 +55,7 @@ GRANT INSERT,SELECT,UPDATE ON woodytoys_db.client TO 'woody_marketing'@'135.125.
 `SHOW GRANTS FOR < nom utilisateur >@< ip address >;`
 
 # SQL INJECTION
-Une personne mal intentionnée peut utiliser les données saisies par l’utilisateur via un formulaire en utilisant des caractères utilisés en sql( les guillemets, point-virgule,...), ce qui lui permettrait d'altérer la data base.
+Une personne mal intentionnée peut utiliser les données saisies par l’utilisateur via un formulaire en utilisant des caractères utilisés en sql( les guillemets, point-virgule,...), ce qui lui permettrait d'altérer la database.
 
 Pour se protéger d'une attaque SQL INJECTION, plusieurs solutions sont possibles : 
 * Vérifier la saisie automatique des formulaires
