@@ -122,6 +122,10 @@ Le service est rajouté dans le fichier de zone de la manière suivante :
 ```
 < nom du service > IN < RR > < adresse IP > 
 ```
+Une fois le fichier de zone modifié, il faut recharger le fichier de zone dans le serveur DNS : 
+```
+service named reload
+```
 Voici une liste des RR fréquemments utilisés : 
 Quelques Ressources Records (RR) utiles:
 
