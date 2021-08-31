@@ -64,5 +64,5 @@ Pour se protéger d'une attaque SQL INJECTION, plusieurs solutions sont possible
 
 * Ne pas envoyer de message d'erreur qui indique la structure de notre database
 * Supprimer les comptes utilisateurs inutiles
-* Mettre à jour régulièrement le serveur SQL
+* Mettre à jour régulièrement le serveur MY_SQL
 * Enregistrer dans la DB les données sensibles ( tel que les credentials ) de manière chiffrée
