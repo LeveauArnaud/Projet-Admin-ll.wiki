@@ -44,14 +44,14 @@ GRANT INSERT,SELECT,UPDATE ON woodytoys_db.client TO 'woody_marketing'@'135.125.
 * _**UPDATE**_ : permet de mettre à jour les lignes d'une table
 
 ## Guide utilisateur
-
+Voici une liste de commandes, permettant de gérer les utilisateurs.
 ### Créer un utilisateur
 `CREATE USER < nom_utilisateur >@< ip address > IDENTIFIED BY < mot de passe >;`
 ### Ajouter des permissions à un utilisateur
 `GRANT < permission > ON < base de données >.< table > TO < nom utilisateur >@< ip address >;`
 ### Supprimer des permissions à un utilisateur
 `REVOKE < permission > ON < base de données >.< table > FROM < nom utilisateur >@< ip address >;`
-### Afficher permission d'un utilisateur
+### Afficher les permissions d'un utilisateur
 `SHOW GRANTS FOR < nom utilisateur >@< ip address >;`
 
 # SQL INJECTION
