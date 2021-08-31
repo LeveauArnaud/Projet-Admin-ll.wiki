@@ -58,27 +58,27 @@ RUN service apache2 restart
 
 ## Ajouter une page web
 Pour ajouter une nouvelle page web il faut  : 
-1. se rentre dans le container via la commande 
+1. se rendre dans le container via la commande <br>
 `docker exec -it < id du container > bash`
-2. Ajouter la nouvelle page dans le dossier du site web correspondent ( /var/www/b2b ou /var/www  )
+2. Ajouter la nouvelle page dans le dossier du site web correspondent ( /var/www/b2b ou /var/www  ) <br>
 ` nano < nouvelle page >`
 3. Sauvegarder la nouvelle page
 
 ## Modifier une page web
 Pour modifier une page web il faut  : 
-1. se rentre dans le container via la commande 
+1. se rentre dans le container via la commande <br>
 `docker exec -it < id du container > bash`
 2. Accéder au dossier racine du site ( /var/www/<site>  )
-3. Modifier la page : 
+3. Modifier la page : <br>
 `nano < page >`
 4. Sauvegarder la page modifiée 
 
 ## Ajouter un site web
 Pour ajouter un nouveau site web il faut  : 
 
-1. se rentre dans le container via la commande `docker exec -it <id du container> bash`
+1. se rendre dans le container via la commande <br> `docker exec -it <id du container> bash`
 
-2. se rentre le dossier sites-available via `cd /etc/apache2/sites-available/` 
+2. se rendre le dossier sites-available via <br> `cd /etc/apache2/sites-available/` 
 3. créer et configurer les fichiers de notre hôte virtuel : 
   * < nouveau site web >.conf
   * < nouveau site web >-le-ssl.conf
@@ -90,9 +90,9 @@ Pour ajouter un nouveau site web il faut  :
 ## Supprimer un site web
 Pour supprimer un site web il faut  : 
 
-1. se rentre dans le container via la commande `docker exec -it <id du container> bash`
+1. se rendre dans le container via la commande <br> `docker exec -it <id du container> bash`
 
-2. se rentre le dossier sites-available via `cd /etc/apache2/sites-available/`
+2. se rendre le dossier sites-available via <br> `cd /etc/apache2/sites-available/`
 3. Supprimer les configurations : <br>
 ` a2dissite <site>.conf ` 
 4. supprimer les fichiers de notre hôte virtuel : 
@@ -105,9 +105,9 @@ Pour supprimer un site web il faut  :
 ## Modifier les configuration d'un site web
 Pour modifier un site web il faut  : 
 
-1. se rentre dans le container via la commande `docker exec -it <id du container> bash`
+1. se rendre dans le container via la commande <br> `docker exec -it <id du container> bash`
 
-2. se rentre le dossier sites-available via `cd /etc/apache2/sites-available/` 
+2. se rendre le dossier sites-available via <br> `cd /etc/apache2/sites-available/` 
 3. modifier les fichiers de notre hôte virtuel : 
   * < site web >.conf
   * < site web >-le-ssl.conf
